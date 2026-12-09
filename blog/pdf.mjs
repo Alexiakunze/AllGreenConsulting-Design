@@ -71,6 +71,7 @@ for (let i = 0; i < lines.length; i++) {
   let mm;
   if ((mm = line.match(/^# (.+)/))) h1 = mm[1];
   else if ((mm = line.match(/^## (.+)/))) blocks.push(`<h2>${inline(mm[1])}</h2>`);
+  else if ((mm = line.match(/^### (.+)/))) blocks.push(`<h3>${inline(mm[1])}</h3>`);
   else if (/^---\s*$/.test(line)) blocks.push('<hr>');
   else if (line.startsWith('|')) {
     const rows = [];
@@ -131,6 +132,8 @@ h1 em{font-style:normal;color:${C.orangeOnGreen}}
 .lbl{display:block;font-size:7.5pt;letter-spacing:2px;text-transform:uppercase;font-weight:600;color:${C.brown};margin-bottom:.5mm}
 h2{margin:6mm 0 2.5mm;font-size:15pt;line-height:1.25;font-weight:600;color:${C.green};break-after:avoid}
 h2+p{break-before:avoid}
+h3{margin:4.5mm 0 2mm;font-size:12pt;line-height:1.3;font-weight:600;color:${C.orange};break-after:avoid}
+h3+p{break-before:avoid}
 ul{margin:0 0 3mm;padding-left:5mm}
 li{margin-bottom:1.5mm}
 .steps{list-style:none;margin:0 0 3mm;padding:0}
