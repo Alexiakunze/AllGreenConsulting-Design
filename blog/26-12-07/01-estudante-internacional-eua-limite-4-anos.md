@@ -9,7 +9,7 @@ publicado: 2026-12-09
 
 # Estudante internacional nos EUA: Justiça derruba o limite de 4 anos e mantém a regra atual
 
-Um juiz federal dos EUA anulou a regra do Departamento de Segurança Interna (DHS) que limitaria a no máximo 4 anos a permanência de estudantes internacionais com visto F-1 e de participantes de intercâmbio com visto J-1. A decisão foi tomada em 16 de novembro de 2026 pelo juiz F. Dennis Saylor IV, do Tribunal Federal de Massachusetts. Com isso, continua valendo o modelo atual, chamado *duration of status*, em que o estudante pode ficar no país enquanto mantiver o curso regular.
+Um juiz federal dos EUA anulou a regra do Departamento de Segurança Interna (DHS) que limitaria a no máximo 4 anos a permanência de estudantes internacionais com visto F-1 e de participantes de intercâmbio com visto J-1. A decisão foi tomada em 16 de novembro de 2026 pelo juiz F. Dennis Saylor IV, do Tribunal Federal de Massachusetts. Com isso, continua valendo o modelo atual, chamado *duration of status*, em que o estudante pode ficar no país enquanto mantiver o curso regular. Para quem é estudante internacional nos EUA, nada muda por enquanto.
 
 Para quem já estuda nos EUA ou planeja um mestrado ou doutorado por lá, a decisão traz previsibilidade. Neste artigo, explicamos o que a regra previa, o que o juiz decidiu, o que acontece agora e como o período de estudos pode ser o começo de um caminho até o green card, inclusive pelo EB-2 NIW.
 

@@ -9,7 +9,7 @@ publicado: 2026-12-09
 
 # Professor nos EUA: como um educador brasileiro pode migrar e conseguir o green card
 
-As escolas públicas americanas empregavam cerca de 387.843 professores sem certificação completa para a disciplina que lecionam, segundo o levantamento de 2026 do Learning Policy Institute (LPI), centro de pesquisa em educação. Nos 29 estados e no Distrito de Columbia que publicaram dados de vagas, havia 37.569 vagas de professor sem preenchimento. As áreas com falta mais citadas pelos estados são educação especial (45 estados), ciências (41) e matemática (40).
+As escolas públicas americanas empregavam cerca de 387.843 professores sem certificação completa para a disciplina que lecionam, segundo o levantamento de 2026 do Learning Policy Institute (LPI), centro de pesquisa em educação. Nos 29 estados e no Distrito de Columbia que publicaram dados de vagas, havia 37.569 vagas de professor sem preenchimento. As áreas com falta mais citadas pelos estados são educação especial (45 estados), ciências (41) e matemática (40). Para quem quer ser professor nos EUA, esses dados mostram onde a necessidade é maior.
 
 Os números mostram demanda, mas o caminho do professor brasileiro até os EUA tem regras próprias. Neste guia, explicamos os vistos mais usados por educadores, como funciona a certificação para dar aula, quando o EB-2 NIW faz sentido para professores e o que fortalece o pedido.
 

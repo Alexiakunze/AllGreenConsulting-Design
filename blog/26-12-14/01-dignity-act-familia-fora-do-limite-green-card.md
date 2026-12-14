@@ -1,15 +1,15 @@
 ---
-title_seo: "Green card: proposta tira a família da conta das vagas"
+title_seo: "Cota de green card: proposta tira a família da conta"
 meta_description: "Entenda a proposta do Dignity Act que deixaria cônjuges e filhos fora do limite anual de green cards por emprego e como ela afetaria a fila do EB-2 NIW."
 slug: dignity-act-familia-fora-do-limite-green-card
-palavra_chave: limite de green card família
+palavra_chave: cota de green card
 palavras_secundarias: Dignity Act, dependentes green card, fila do EB-2, Visa Bulletin 2027, reforma imigratória EUA, EB-2 NIW com família
 publicado: 2026-12-14
 ---
 
-# Como funcionaria a proposta que tira a família da conta do green card
+# Cota de green card: como funcionaria a proposta que tira a família da conta
 
-Hoje, quando um profissional recebe o green card por emprego junto com a família, cada pessoa ocupa uma vaga da cota anual. Um projeto de lei em discussão no Congresso americano, o Dignity Act, propõe mudar isso: só o profissional que fez o pedido contaria no limite anual. Cônjuges e filhos menores receberiam o green card sem consumir vagas.
+Hoje, quando um profissional recebe o green card por emprego junto com a família, cada pessoa ocupa uma vaga da cota de green card do ano. Um projeto de lei em discussão no Congresso americano, o Dignity Act, propõe mudar isso: só o profissional que fez o pedido contaria no limite anual. Cônjuges e filhos menores receberiam o green card sem consumir vagas.
 
 A proposta ainda não é lei. Neste artigo, explicamos como a cota funciona hoje, o que o projeto propõe, como isso poderia afetar a fila do EB-2 NIW e em que pé está a discussão.
 
@@ -98,6 +98,10 @@ O Dignity Act é liderado pela deputada republicana María Elvira Salazar, da Fl
 - **Antecedentes:** a ideia de tirar os dependentes da conta já apareceu em outros projetos, como o RELIEF Act, de 2019, e nenhum foi aprovado.
 
 Para virar lei, o texto precisa ser aprovado pela Câmara e pelo Senado e sancionado pelo presidente.
+
+## O que dizem os críticos e os apoiadores
+
+Os apoiadores da mudança argumentam que a cota foi pensada para atrair profissionais e que contar os familiares reduz, na prática, o número de trabalhadores qualificados que os EUA recebem por ano. Os críticos argumentam que a mudança aumentaria o número total de pessoas que recebem green card a cada ano, sem uma decisão explícita do Congresso de ampliar a imigração. Esse debate deve voltar quando o projeto for reapresentado.
 
 ## O que fazer enquanto isso
 

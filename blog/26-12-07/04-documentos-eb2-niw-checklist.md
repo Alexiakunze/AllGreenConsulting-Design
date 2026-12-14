@@ -2,14 +2,14 @@
 title_seo: "Documentos do EB-2 NIW: checklist completo para 2026"
 meta_description: "Lista dos documentos do EB-2 NIW: formulários, taxas, diplomas, provas dos três critérios, cartas e traduções. Checklist atualizado em dezembro de 2026."
 slug: documentos-eb2-niw-checklist
-palavra_chave: documentos EB-2 NIW
+palavra_chave: documentos do EB-2 NIW
 palavras_secundarias: checklist EB-2 NIW, o que precisa para o EB-2 NIW, formulário I-140 NIW, cartas de recomendação NIW, taxa I-140 2026, ETA-9089 NIW
 publicado: 2026-12-09
 ---
 
 # Documentos do EB-2 NIW: checklist completo para montar o seu processo
 
-O EB-2 NIW é um pedido documental. Não há entrevista de emprego, sorteio nem empresa patrocinadora: o USCIS decide com base no que está no processo. Por isso, a escolha e a organização dos documentos têm peso direto no resultado.
+Saber quais são os documentos do EB-2 NIW é o primeiro passo para montar um processo forte. O EB-2 NIW é um pedido documental. Não há entrevista de emprego, sorteio nem empresa patrocinadora: o USCIS decide com base no que está no processo. Por isso, a escolha e a organização dos documentos têm peso direto no resultado.
 
 Neste checklist, reunimos os documentos do pedido inicial, o formulário I-140, separados por finalidade: formulários e taxas, identificação, qualificação para o EB-2 e provas dos três critérios do caso *Matter of Dhanasar*. No fim, mostramos os documentos da etapa seguinte, a emissão do green card.
 

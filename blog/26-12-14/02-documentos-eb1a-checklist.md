@@ -2,16 +2,16 @@
 title_seo: "Documentos do EB-1A: checklist dos 10 critérios em 2026"
 meta_description: "Quais documentos o pedido de EB-1A exige: formulários, taxas, provas dos 10 critérios de habilidade extraordinária, cartas e traduções. Checklist 2026."
 slug: documentos-eb1a-checklist
-palavra_chave: documentos EB-1A
+palavra_chave: documentos do EB-1A
 palavras_secundarias: EB-1A habilidade extraordinária, critérios EB-1A, checklist EB-1A, green card para atletas e artistas, EB-1A ou EB-2 NIW, I-140 EB-1A
 publicado: 2026-12-14
 ---
 
 # Documentos do EB-1A: como montar o pedido de green card por habilidade extraordinária
 
-O EB-1A é a categoria de green card para pessoas com habilidade extraordinária em ciências, artes, educação, negócios ou esportes. Assim como o EB-2 NIW, ele dispensa oferta de emprego: o próprio profissional faz o pedido. A diferença está no nível de prova. O EB-1A exige demonstrar que a pessoa está entre o pequeno percentual que chegou ao topo da sua área, com reconhecimento nacional ou internacional constante.
+Reunir os documentos do EB-1A é a parte mais trabalhosa do pedido. O EB-1A é a categoria de green card para pessoas com habilidade extraordinária em ciências, artes, educação, negócios ou esportes. Assim como o EB-2 NIW, ele dispensa oferta de emprego: o próprio profissional faz o pedido. A diferença está no nível de prova. O EB-1A exige demonstrar que a pessoa está entre o pequeno percentual que chegou ao topo da sua área, com reconhecimento nacional ou internacional constante.
 
-Por isso, o EB-1A é um pedido construído com documentos. Neste checklist, organizamos o que entra no processo: formulários, taxas, provas dos critérios definidos em regulamento, cartas, traduções e o que vem depois da aprovação.
+Por isso, os documentos do EB-1A definem o resultado do pedido. Neste checklist, organizamos o que entra no processo: formulários, taxas, provas dos critérios definidos em regulamento, cartas, traduções e o que vem depois da aprovação.
 
 ## Como o USCIS analisa o EB-1A
 
@@ -143,6 +143,10 @@ Com o I-140 aprovado e a data de prioridade dentro da data de corte do EB-1 no V
 
 - **Nos EUA:** ajuste de status com o formulário I-485, exame médico I-693, certidões e documentos dos dependentes.
 - **Fora dos EUA:** processo consular com o formulário DS-260, certidões, atestados de antecedentes, exame médico e entrevista.
+
+## Quanto tempo leva
+
+Com o processamento premium, o USCIS toma uma ação no pedido em até 15 dias úteis. Sem ele, os prazos variam bastante e podem passar de um ano, segundo estimativas de escritórios especializados. Depois da aprovação, a emissão do green card depende da data de corte da categoria EB-1 no Visa Bulletin do mês. Montar o processo com todas as provas desde o início reduz o risco de pedidos de provas adicionais, que atrasam a decisão.
 
 ## EB-1A ou EB-2 NIW?
 

@@ -9,7 +9,7 @@ publicado: 2026-12-14
 
 # Piloto nos EUA: como um piloto brasileiro pode se qualificar para o EB-2 NIW
 
-A Boeing projeta que a América do Norte vai precisar de 122 mil novos pilotos entre 2026 e 2045, segundo o seu relatório anual de demanda por profissionais da aviação, o *Pilot and Technician Outlook* de 2026. Boa parte dessa demanda vem da aposentadoria de pilotos, especialmente na América do Norte e na Europa.
+A Boeing projeta que a América do Norte vai precisar de 122 mil novos pilotos entre 2026 e 2045, segundo o seu relatório anual de demanda por profissionais da aviação, o *Pilot and Technician Outlook* de 2026. Boa parte dessa demanda vem da aposentadoria de pilotos, especialmente na América do Norte e na Europa. Para quem pensa em trabalhar como piloto nos EUA, o cenário é de demanda, mas o caminho exige planejamento em duas frentes: o green card e a licença da FAA.
 
 Para o piloto brasileiro, o número chama atenção. Mas o caminho até o green card pelo EB-2 NIW tem exigências específicas, e o USCIS tem sido rigoroso com pedidos de pilotos. Neste guia, explicamos como o piloto se qualifica ao EB-2, o que o USCIS tem decidido em casos de aviação, como funciona a licença da FAA e o que fortalece o pedido.
 

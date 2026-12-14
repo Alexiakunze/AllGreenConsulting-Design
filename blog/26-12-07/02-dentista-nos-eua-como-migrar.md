@@ -9,7 +9,7 @@ publicado: 2026-12-09
 
 # Dentista nos EUA: como migrar e trabalhar como dentista sendo brasileiro
 
-Os EUA têm cerca de 63,7 milhões de pessoas vivendo em áreas oficialmente classificadas como de escassez de dentistas, segundo dados da HRSA, a agência federal de recursos de saúde, organizados pela KFF com base em 31 de dezembro de 2025. Para eliminar essas áreas de escassez, seriam necessários cerca de 10.700 dentistas a mais.
+Os EUA têm cerca de 63,7 milhões de pessoas vivendo em áreas oficialmente classificadas como de escassez de dentistas, segundo dados da HRSA, a agência federal de recursos de saúde, organizados pela KFF com base em 31 de dezembro de 2025. Para eliminar essas áreas de escassez, seriam necessários cerca de 10.700 dentistas a mais. Para quem pensa em trabalhar como dentista nos EUA, esses números mostram onde está a demanda.
 
 Para o dentista brasileiro, esse cenário abre portas, mas o caminho tem duas etapas que andam em paralelo: a imigração, que define o direito de morar nos EUA, e a licença profissional, que define o direito de atender pacientes. Neste guia, explicamos as duas, com foco no EB-2 NIW, o green card que dispensa empregador.
 
@@ -105,6 +105,10 @@ O plano apresentado ao USCIS precisa ser viável. Se o dentista propõe atender 
 - cartas de especialistas independentes sobre o impacto do trabalho;
 - dados oficiais sobre escassez de dentistas nos EUA, como os da HRSA;
 - resultado do INBDE ou carta de admissão em programa americano, quando o plano envolver atendimento clínico.
+
+## Quanto custa se preparar
+
+O custo depende do caminho escolhido. Os programas de *advanced standing* cobram anuidades de faculdades americanas e exigem dedicação integral por 2 a 3 anos. O INBDE, os exames clínicos e a avaliação de credenciais têm taxas próprias. No EB-2 NIW, as taxas do governo para o pedido inicial são de US$ 715 do I-140 e US$ 600 do Programa de Asilo, além de US$ 2.965 se o dentista optar pelo processamento premium. Vale montar um orçamento que cubra as duas etapas, imigração e licença.
 
 ## Quanto tempo leva
 
